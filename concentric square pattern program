@@ -1,0 +1,27 @@
+class Main {
+    public static void main(String[] args) {
+
+        int n = 3;
+        int rows = (2 * n) - 1;
+
+        for (int i = 0; i < rows; i++) {
+
+            for (int j = 0; j < rows; j++) {
+
+                int top = i;
+                int bottom = rows - 1 - i;
+                int left = j;
+                int right = rows - 1 - j;
+
+                int min = Math.min(
+                    Math.min(top, bottom),
+                    Math.min(left, right)
+                );
+
+                System.out.print((n - min + 2) + " ");
+            }
+
+            System.out.println();
+        }
+    }
+}
